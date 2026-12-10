@@ -106,3 +106,10 @@ def add_review(request):
         return JsonResponse({"status": 200})
     except Exception:
         return JsonResponse({"status": 401, "message": "Error in posting review"})
+
+
+from .models import CarModel
+
+def get_cars(request):
+    cars = CarModel.objects.select_related("car_make").all()
+    return JsonResponse({"CarModels": [{"CarMake": c.car_make.name, "CarModel": c.name} for c in cars]})

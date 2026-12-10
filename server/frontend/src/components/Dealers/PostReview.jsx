@@ -81,7 +81,7 @@ const PostReview = () => {
     });
     const retobj = await res.json();
     
-    let carmodelsarr = Array.from(retobj.CarModels)
+    let carmodelsarr = Array.from(retobj.CarModels || retobj.cars || [])
     setCarmodels(carmodelsarr)
   }
   useEffect(() => {

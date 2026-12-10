@@ -20,7 +20,7 @@ SECRET_KEY =\
 
 DEBUG = True
 
-ALLOWED_HOSTS = ['localhost','balintexefre-8000.theianext-1-labs-prod-misc-tools-us-east-0.proxy.cognitiveclass.ai']
+ALLOWED_HOSTS = ['localhost', '127.0.0.1', '*']
 CSRF_TRUSTED_ORIGINS = ['https://balintexefre-8000.theianext-1-labs-prod-misc-tools-us-east-0.proxy.cognitiveclass.ai']
 
 REST_FRAMEWORK = {
